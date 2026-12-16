@@ -8,11 +8,11 @@ for i in range(1,11):
 
 # find the sum of n natural numbers
 
-n = int(input("Enter the number - "))
-total = 0
-for i in range(1, n+1):
-    total = total + i
-print("The sum of number is - ", total)
+# n = int(input("Enter the number - "))
+# total = 0
+# for i in range(1, n+1):
+#     total = total + i
+# print("The sum of number is - ", total)
 
 # break and continue
 
@@ -24,4 +24,15 @@ for i in range(1, 6):
 for i in range(1, 6):
     if(i == 3):
         continue
+    print(i)
+
+# step in range function
+
+for i in range(1,21,2):
+    print(i)
+
+#  loop in string
+
+name = "hello"
+for i in name:
     print(i)
