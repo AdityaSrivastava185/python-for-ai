@@ -18,4 +18,25 @@ l1.append("aman")
 print(l1)
 
 # print the memory cell number of the list l1
-print(id(l1))       
+print(id(l1))   
+
+l1 = [10, "A", 30]
+l2 = ["A", "B"]
+for i in l1:
+    if i in l2:
+        print(i," is found in l2")
+    else:
+        print(i, " Not found in l2")
+
+
+# slicing in list
+
+l1 = [21, 45, 67, 89, 90, 54, 34]
+print(l1[0:5])
+print(l1[:7])
+print(l1[4:])
+print(l1[::2])
+print(l1[::-1])
+print(l1[::])
+print(l1[5:1])
+print(l1[4::])
