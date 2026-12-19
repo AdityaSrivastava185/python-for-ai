@@ -40,3 +40,32 @@ print(l1[::-1])
 print(l1[::])
 print(l1[5:1])
 print(l1[4::])
+
+# built in functions in list
+
+l1 = [12, 20, 30, 40, 50]
+print("length", len(l1))
+l1.append(60)
+print("List after appending 60 - ", l1)
+l1.append([70, 80])
+print("List after appending 70 and 80 - ", l1)
+x = ("Hello", 2,3)
+l2 = list(x)
+print("converting the collection into list - ", list(x))
+print(l1.index(40))
+print(l2.index('Hello'))
+l1[0] = 100
+print("List - ", l1)
+l1.insert(1,15)
+print("List after inserting value 15 at index number 1 - ", l1)
+print("reversing the list - ", l1.reverse())
+
+# append and extend function
+
+l3 = [10,20]
+l3.append(30)
+l3.append([40, 50])
+l3.extend([70, 80, 90])
+print("list after appending - ", l3)
+print("list after appending multiple elements - ", l3)
+print("list after extending multiple items - ", l3)
