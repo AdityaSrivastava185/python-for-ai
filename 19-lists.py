@@ -69,3 +69,22 @@ l3.extend([70, 80, 90])
 print("list after appending - ", l3)
 print("list after appending multiple elements - ", l3)
 print("list after extending multiple items - ", l3)
+
+# pop, remove and clear function 
+
+l4 = [10, 20, 30, 40, 50, 30, 60, 70, 80]
+l4.remove(40)
+l4.pop()
+# l4.clear()
+print("list after removing 40 - ", l4)
+print("list after pop - ", l4)
+# print("list after clear - ", l4)
+l4.sort()
+print("list after sorting - ", l4)
+l4.reverse()
+print("list after reverse - ", l4)
+l5 = l4.copy
+print("Copied list - ", l5)
+
+# min, max and count funtion
+
