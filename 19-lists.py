@@ -88,3 +88,16 @@ print("Copied list - ", l5)
 
 # min, max and count funtion
 
+print(min(l4))
+print(max(l4))
+print(l4.count(30))
+
+#  del statement
+# del statement deletes the specified list of elements , slice them and complete list
+
+del l4[0]
+print(l4)
+del l4[2:5]
+print(l4)
+del l4
+print(l4)
