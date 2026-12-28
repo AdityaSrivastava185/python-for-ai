@@ -15,7 +15,7 @@ for i in range(1,11):
 # print("The sum of number is - ", total)
 
 # break and continue
-
+# break terminates the loop and continue skips the iteration for specific true condition and move on for the next process of iteration
 for i in range(1, 6):
     if(i == 3):
         break

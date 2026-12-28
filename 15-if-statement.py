@@ -42,3 +42,6 @@ elif userage > 10 and userage < 60:
     print("fare of the ticket is 200")
 else:
     print("fare of the ticket is 250")
+
+
+# match condition

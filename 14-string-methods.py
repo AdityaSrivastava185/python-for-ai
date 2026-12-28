@@ -28,6 +28,7 @@ print(spacedname.strip())
 print(spacedname.replace(" ", ""))
 
 # find method
+# it returns the index value of first occurance of the given string
 print(name.find('Welcome'))
 
 # cneter method

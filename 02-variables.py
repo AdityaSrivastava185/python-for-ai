@@ -1,3 +1,5 @@
+# variables are the containers that holds the value of specific data type
+
 name = "user"
 age = 19
 print(name)
